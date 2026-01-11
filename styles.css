@@ -1,0 +1,383 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "poppins", serif;
+}
+
+
+body{
+ background-color: rgb(222, 177, 106);
+}
+
+
+
+
+
+
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 3rem auto;
+    padding: 0 0.5rem;
+    min-width: 1200px;
+}
+
+
+.logo{
+    width: 120px;
+    height: auto;
+    display: block;
+}
+
+.navigation ul{
+    display: flex;
+    list-style-type: none;
+    gap: 2rem;
+}
+
+
+
+.navigation a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+
+.navigation a:hover{
+    color: rgba(221, 123, 37, 0.979);
+}
+
+
+hr{
+    opacity: 100%;
+}
+
+.background{
+    background-color: rgb(222, 177, 106);
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem auto;
+    max-width: 1200px;
+}
+
+
+.heroSub{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+
+.name{
+    font-size: 3rem;
+    color: rgb(255, 136, 0);
+}
+
+
+.title{
+    font-size: 4rem;
+    color: rgb(255, 136, 2);
+}
+
+
+.aboutme{
+    font-size: 2rem;
+    color: rgb(46, 72, 95);
+}
+  
+
+.heroImg{
+        height: 500px;
+    width: 500px;
+    transition: transform 0.25;
+    object-fit: contain;
+}
+
+
+
+
+.background1{
+    background-color: rgb(255, 255, 255);
+}
+
+
+.AboutUsImg{
+    height: 300px;
+    width: 300px;
+    transition: transform 0.25;
+    object-fit: contain;
+}
+
+
+.TextContainer{
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+    gap: 40px;
+    padding: 30px ;
+}
+
+
+.TextTitle{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    text-align: center;
+}
+
+
+.AboutName{
+    color: #000000;
+    font-size: 60px;
+    margin: 0;
+}
+
+
+.AboutTitle{
+    color: #000;
+    font-size: 60px;
+    margin: 0;
+}
+
+
+.AboutMePar{
+  text-align: center;
+    color: #ec9843;
+    line-height: 1.6;
+    width: 89%;
+    margin: auto;
+    font-size: 1.5rem;
+}
+
+
+
+
+#menu {
+  background-color:rgb(222, 177, 106);;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+#menu h2 {
+  font-size: 36px;
+  margin-bottom: 50px;
+  color: #e63946;
+}
+
+/* الشبكة */
+.menu-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+/* الكرت */
+.menu-item {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  width: 100%;
+  max-width: 280px;
+  height: 420px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.menu-item:hover {
+  transform: translateY(-6px);
+}
+
+/* الصورة */
+.menu-item img {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+/* النص */
+.menu-item h3 {
+  font-size: 20px;
+  margin: 10px 0 5px;
+  color: #333;
+}
+
+.menu-item p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.menu-item span {
+  margin-top: auto;
+  font-size: 18px;
+  font-weight: bold;
+  color: #e63946;
+}
+
+
+.AboutName{
+    color: #000000;
+    font-size: 60px;
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0 0.5rem;
+}
+
+
+.AboutTitle{
+    color: #000000;
+    font-size: 60px; 
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0 0.5rem;
+}
+
+
+.ContactTitle{
+   display: flex;
+   flex-direction: column; /* عمودي: العنوان فوق، الهاتف والإيميل تحت */
+   align-items: center;
+   justify-content: center;
+   gap: 1rem;  /* مسافة بين العنوان والهاتف/الإيميل */
+   text-align: center;
+   width: 100%;
+}
+
+
+
+.Contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin: 0;
+    text-align: center;
+}
+
+
+
+.Contact h3, .Contact a{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+
+.EmailAndPhone{
+   display: flex;
+    flex-wrap: nowrap;     /* يمنع النزول لسطر جديد */
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    white-space: nowrap;   /* يضمن سطر واحد */ 
+}
+
+
+.SocialMedia{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 20px;
+}
+
+
+.SocialMedia a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    background-color: rgba(57, 62, 70 , 0.5);
+    backdrop-filter: blur(4px);
+    padding: 1rem;
+}
+
+
+.SocialMedia img{
+    width: 24px;
+    height: 24px;
+}
+
+
+footer{
+  color: #fff;
+  padding: 40px 20px 20px 20px;
+  font-family: Arial,sans-serif;
+}
+.footer-content{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    min-width: 1200px;
+    margin: auto;
+}
+.footer-box{
+    flex: 1;
+    min-width: 200px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.footer-box h4{
+    margin-bottom: 10px;
+}
+.footer-box p{
+    margin: 0;
+}
+footer.Copyright-footer{
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px solid #444;
+}
+@media(max-width: 1023px){
+    .hero{
+        flex-direction: column;
+        gap: 1rem;
+        padding: 2rem 1rem;
+    }
+
+    .TextContainer{
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .EmailAndPhone{
+        flex-direction: column;
+        gap: 1rem;
+        white-space: normal;
+    }
+
+    .ContactTitle h2{
+        font-size: 1.8rem;
+    }
+
+    .Contact h3{
+        font-size: 1rem;
+    }
+
+    .menu-item img{
+        width: 150px;
+        height: 150px;
+    }
+}
